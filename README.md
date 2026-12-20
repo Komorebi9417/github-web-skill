@@ -25,7 +25,7 @@ python scripts/gh.py diag      # 唯一入口，先只读诊断：看你的网�
 
 ---
 
-## 1. 作用
+# 1. 作用
 
 **GitHub 访问层（GitHub 加速器 / 镜像切换器）**：在网络受限、DNS 被污染、代理环境变量干扰、或者单纯"下载太慢"的环境下，**稳定地** clone / pull / push 仓库、取仓库里的任意文件、下载 Release 资产、调 GitHub API，并帮**人**恢复浏览器访问。
 
